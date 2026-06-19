@@ -1,0 +1,4 @@
+# tags/core/.gitkeep
+# Core built-in tags live here (rbx:if, rbx:foreach, rbx:bind, rbx:text, etc.)
+# Each tag may export a handler function consumed by the runtime/parser.
+# Phase 1: Directory placeholder. Implementation begins in next iteration.

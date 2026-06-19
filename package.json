@@ -1,0 +1,20 @@
+{
+  "name": "rubex",
+  "version": "0.1.0",
+  "description": "Rubex - Modern client-side templating language inspired by CFML. Uses <rbx: custom tags for reactive browser UIs.",
+  "type": "module",
+  "main": "src/runtime.js",
+  "scripts": {
+    "dev": "echo 'Phase 1: No dev server yet'",
+    "build": "echo 'Phase 2: Build pipeline TBD'",
+    "test": "echo 'Tests coming soon'",
+    "lint": "echo 'Lint config pending'"
+  },
+  "keywords": ["templating", "cfml", "reactive", "client-side", "rbx", "dsl"],
+  "author": "Timothy B. Rubel",
+  "license": "AGPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trubel/rubex.git"
+  }
+}

@@ -1,0 +1,30 @@
+# Rubex .gitignore
+
+# Dependencies
+node_modules/
+
+# Build / dist
+/dist
+*.min.js
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Logs & temp
+*.log
+npm-debug.log*
+.yarn-integrity
+
+# Env
+.env*
+!.env.example
